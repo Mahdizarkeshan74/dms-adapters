@@ -1266,6 +1266,16 @@
 		)
 		(uuid "ef000a6d-e792-490f-a15d-9825e5b675a0")
 	)
+	(text "Entwürft von Mahdi Zarkeshan "
+		(exclude_from_sim no)
+		(at 192.532 173.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f5fbb1db-2302-4fce-8ae9-74c9d0d1f469")
+	)
 	(no_connect
 		(at 172.72 76.2)
 		(uuid "2272692a-f396-4c0c-aee8-0e42ae8ed86e")
