@@ -1226,6 +1226,16 @@
 		)
 		(uuid "3e77e29b-e507-47b8-badf-3b5b9fd1d919")
 	)
+	(text "Vier und Sechs Leitertechnik \n"
+		(exclude_from_sim no)
+		(at 192.024 168.656 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "521435ca-2cd6-41b7-96fc-15cd394a2a59")
+	)
 	(text "Fühlerleitung"
 		(exclude_from_sim no)
 		(at 98.806 93.472 0)
