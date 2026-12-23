@@ -63,4 +63,4 @@ Die Pinbelegung ist je nach Messverstärker verschieden. Vor dem Anschließen im
 
 ## Status
 
-Die Platine wurde noch nicht gefertigt und nicht getestet.
+Die Platine ist fertig entwickelt. Schaltplan und Layout sind abgeschlossen.
