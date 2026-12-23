@@ -65,7 +65,5 @@ Die Pinbelegung ist je nach Messverstärker verschieden. Vor dem Anschließen im
 
 Die Platine ist fertig entwickelt. Schaltplan und Layout sind abgeschlossen.
 
-## Autor 
 
-Entwickelt von Mahdi Zarkeshan 
 
