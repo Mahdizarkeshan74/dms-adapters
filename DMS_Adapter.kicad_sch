@@ -1226,16 +1226,6 @@
 		)
 		(uuid "3e77e29b-e507-47b8-badf-3b5b9fd1d919")
 	)
-	(text "Vier und SechsLeitertechnik \n"
-		(exclude_from_sim no)
-		(at 192.024 168.656 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "521435ca-2cd6-41b7-96fc-15cd394a2a59")
-	)
 	(text "Fühlerleitung"
 		(exclude_from_sim no)
 		(at 98.806 93.472 0)
@@ -1275,6 +1265,18 @@
 			)
 		)
 		(uuid "ef000a6d-e792-490f-a15d-9825e5b675a0")
+	)
+	(text "Vier und sechsleitertechnik "
+		(exclude_from_sim no)
+		(at 194.31 170.942 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+		)
+		(uuid "fecc905f-6897-4867-b754-777812a77299")
 	)
 	(no_connect
 		(at 172.72 76.2)
